@@ -18,7 +18,7 @@ but no `Nat` read from data certify at 1.9 GB; a small module that reads a
 
 ## Measurements
 
-| Root (in `lexlean-trace` of humuhumu33/blake3-uor, `checkTrace`) | Conversion from file bytes to `Nat` | Cap | Outcome |
+| Root (in `lexlean-trace` of trinityinvestor/blake3-uor, `checkTrace`) | Conversion from file bytes to `Nat` | Cap | Outcome |
 | --- | --- | --- | --- |
 | full checker | 32-step `iterate` doubling a `Nat` | 6 GB, 8 GB, 11 GB (certificate alone, by hand) | killed (OOM) each time; the `lean` process had 7.2 GB resident at the 8 GB kill |
 | full checker | the 32 bit weights summed, written out | 6 GB | killed |
@@ -46,7 +46,7 @@ first and are not the problem.
 ## Reproduce
 
 ```bash
-git clone https://github.com/humuhumu33/blake3-uor && cd blake3-uor   # once the branch is public
+git clone https://github.com/trinityinvestor/blake3-uor && cd blake3-uor   # once the branch is public
 git checkout feat/blake3-lexlean
 # the near-empty checker: every blob case stubbed, only the DigestSet check left
 for c in checkpointCase chunkCase parentCase outputCase eventsCase rootCase; do

@@ -12,8 +12,8 @@ edition = "2021"
 rust-version = "1.89"
 license = "MIT OR Apache-2.0"
 # Instantiated repositories set their own URLs here.
-repository = "https://github.com/humuhumu33/blake3-uor"
-homepage = "https://github.com/humuhumu33/blake3-uor"
+repository = "https://github.com/trinityinvestor/blake3-uor"
+homepage = "https://github.com/trinityinvestor/blake3-uor"
 authors = ["UOR Foundation"]
 keywords = []
 categories = []

@@ -1,6 +1,6 @@
 # blake3-uor
 
-**Try it in your browser: <https://humuhumu33.github.io/blake3-uor/>.** The page
+**Try it in your browser: <https://trinityinvestor.github.io/blake3-uor/>.** The page
 runs the `hash`, `keyedHash` and `deriveKey` programs of Prism image `f20bd6c0`
 in the image's own engine, checks every part by SHA-256 first, and compares
 each result with an independent BLAKE3. Its source is the `gh-pages` branch.
